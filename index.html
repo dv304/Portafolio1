@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daniel Valderrama · Diseñador Industrial</title>
+  <meta name="description" content="Portafolio de Daniel Valderrama, diseñador industrial (Univalle): objetos, planos y joyería. Metalurgia, CNC, corte láser e impresión 3D." />
+  <meta name="theme-color" content="#f4f3ef" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230a0a0a'/><text x='50' y='63' font-size='38' font-family='Georgia' font-style='italic' text-anchor='middle' fill='%23f4f3ef'>dv</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="importmap">
+    { "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    } }
+  </script>
+</head>
+<body class="is-loading">
+
+  <!-- ===== LOADER ===== -->
+  <div class="loader" aria-hidden="true">
+    <span class="loader__name">Daniel Valderrama</span>
+    <span class="loader__count"><span>0</span></span>
+  </div>
+
+  <!-- Cursor -->
+  <div class="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"><em>Ver</em></span></div>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav">
+    <a href="#inicio" class="nav__logo">Daniel Valderrama</a>
+    <nav class="nav__links">
+      <a href="#servicios">Servicios</a>
+      <a href="#herramientas">Herramientas</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#musica">Música</a>
+      <a href="#contacto" class="nav__cta">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== HERO: anillo 3D ===== -->
+    <section id="inicio" class="hero">
+      <h1 class="hero__title" aria-label="Daniel Valderrama">
+        <span class="reveal-line"><span>Daniel</span></span>
+        <span class="reveal-line reveal-line--right"><span>Valderrama</span></span>
+      </h1>
+
+      <!-- Escena 3D (hero3d.js) -->
+      <div class="hero__stage">
+        <canvas id="ring3d" aria-label="Anillo de plata con diamante en 3D"></canvas>
+        <div class="hero__fallback" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero__meta hero__meta--left">
+        <span class="mono">Diseñador industrial</span>
+        <span class="mono">Universidad del Valle</span>
+      </div>
+      <div class="hero__meta hero__meta--right">
+        <p class="hero__lead">Diseño <em class="rotator"><span class="rotator__word">objetos</span></em><br />que no se quedan en un render.</p>
+      </div>
+      <div class="hero__foot">
+        <span class="mono">Diseño industrial</span>
+        <span class="mono hero__ring"><span id="ringName">Solitario · Plata · Diamante</span></span>
+        <a href="#servicios" class="mono">Scroll ↓</a>
+      </div>
+    </section>
+
+    <!-- ===== MANIFIESTO ===== -->
+    <section class="manifesto">
+      <p class="manifesto__text split">Diseño objetos, planos y joyas. Me especializo en <em>metalurgia y joyería</em>, y opero las máquinas que los hacen reales.</p>
+    </section>
+
+    <!-- ===== MARQUEE ===== -->
+    <section class="marquee" aria-label="Programas y máquinas">
+      <div class="marquee__track" id="logoTrack"></div>
+    </section>
+
+    <!-- ===== SERVICIOS: tarjetas colgando ===== -->
+    <section id="servicios" class="services">
+      <!-- formas abstractas que flotan y se deforman -->
+      <div class="services__bg" aria-hidden="true">
+        <span class="blob blob--1"></span>
+        <span class="blob blob--2"></span>
+        <span class="blob blob--3"></span>
+        <svg class="squiggle" viewBox="0 0 400 120"><path d="M0 60 C 50 0, 100 120, 150 60 S 250 0, 300 60 S 400 120, 400 60" /></svg>
+      </div>
+      <div class="section-head">
+        <h2 class="display">Lo que <em>hago</em></h2>
+        <p class="sub">Pasa el cursor por las tarjetas.</p>
+      </div>
+      <div class="line">
+        <svg class="line__wire" viewBox="0 0 1000 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 10 Q500 60 1000 10" /></svg>
+        <div class="hang" style="--top:12px" data-tone="blue"><span class="hang__pin"></span><div class="hang__card"><h3>Diseño de objetos</h3><p>De la idea al modelo CAD, pensando siempre en cómo se va a fabricar.</p></div></div>
+        <div class="hang" style="--top:28px" data-tone="orange"><span class="hang__pin"></span><div class="hang__card"><h3>Joyería y metalurgia</h3><p>Joyas y piezas en metal diseñadas según el material y el proceso.</p></div></div>
+        <div class="hang" style="--top:36px" data-tone="yellow"><span class="hang__pin"></span><div class="hang__card"><h3>Planos técnicos</h3><p>Cotas, tolerancias y despieces claros para el taller.</p></div></div>
+        <div class="hang" style="--top:28px" data-tone="pink"><span class="hang__pin"></span><div class="hang__card"><h3>CNC · Láser · 3D</h3><p>Opero las máquinas: preparo archivos, corto, grabo e imprimo.</p></div></div>
+        <div class="hang" style="--top:12px" data-tone="green"><span class="hang__pin"></span><div class="hang__card"><h3>Prototipado</h3><p>Del modelo a la pieza real: pruebas, ajustes y validación.</p></div></div>
+      </div>
+    </section>
+
+    <!-- ===== HERRAMIENTAS ===== -->
+    <section id="herramientas" class="tools">
+      <div class="section-head section-head--split">
+        <h2 class="display">Del archivo<br /><em>a la máquina</em></h2>
+        <p class="sub">Los programas que uso a diario. Y si algo no lo sé, lo aprendo rápido.</p>
+      </div>
+      <!-- Burbujas: se llenan desde script.js (✏️ edita el arreglo TOOLS) -->
+      <div class="bubbles" id="bubbles"></div>
+      <div class="bubbles__foot">
+        <div class="bubbles__legend mono" id="bubbleLegend"></div>
+        <span class="mono bubbles__hint">Empújalas o arrástralas</span>
+      </div>
+    </section>
+
+    <!-- ===== SOBRE MÍ ===== -->
+    <section id="sobre-mi" class="about">
+      <figure class="about__photo">
+        <!-- ✏️ Tus fotos (carpeta img/). Cambian como cartas: solas o con un clic. Puedes agregar más -->
+        <div class="about__pics" id="picDeck" title="Clic para cambiar la foto">
+          <div class="pic-card is-front" style="--base:#f4e6d8; --sun:#f08a5d; --ink2:#7a3b22"><img src="img/daniel-1.webp" alt="Daniel Valderrama con chaqueta roja" /></div>
+          <div class="pic-card" style="--base:#e9e3f6; --sun:#8f6ad8; --ink2:#3d2a6b"><img src="img/daniel-2.webp" alt="Daniel Valderrama con chaqueta morada haciendo un pulgar arriba" /></div>
+        </div>
+        <figcaption class="mono">Daniel Valderrama</figcaption>
+      </figure>
+      <div class="about__text">
+        <h2 class="display">Hola, soy <em>Daniel</em></h2>
+        <!-- ✏️ Tu bio -->
+        <p class="about__p">Soy diseñador industrial de la Universidad del Valle y técnico en programación de software, con formación en metodologías de investigación y experiencia en grupos de investigación.</p>
+        <p class="about__p">Diseño objetos, planos y joyas, y me especializo en el sector de la metalurgia y la joyería. Opero maquinaria CNC, corte láser e impresión 3D, así que mi trabajo no se queda en un render: termina en una pieza real.</p>
+        <p class="about__quote">“Estoy en constante aprendizaje. Si algo no lo sé, lo aprendo rápido.”</p>      </div>
+    </section>
+
+    <!-- ===== SPOTIFY + VINILO ===== -->
+    <section id="musica" class="music">
+      <div class="music__layout">
+        <div class="music__side">
+          <h2 class="display">Lo que <em>escucho</em></h2>
+
+          <!-- Tocadiscos -->
+          <div class="turntable" id="player">
+            <div class="vinyl">
+              <div class="vinyl__disc">
+                <div class="vinyl__label" id="cdLabel"></div>
+              </div>
+              <span class="vinyl__shine" aria-hidden="true"></span>
+              <span class="vinyl__spindle" aria-hidden="true"></span>
+            </div>
+            <svg class="tonearm" viewBox="0 0 120 260" aria-hidden="true">
+              <circle cx="92" cy="26" r="18" class="tonearm__base" />
+              <circle cx="92" cy="26" r="6" class="tonearm__pivot" />
+              <path d="M92 26 L92 170 Q92 200 70 222" class="tonearm__arm" />
+              <rect x="56" y="214" width="24" height="34" rx="4" transform="rotate(38 68 231)" class="tonearm__head" />
+            </svg>
+            <button class="turntable__btn" id="cdToggle" aria-label="Pausar disco"><span class="mono">Pausa</span></button>
+          </div>
+
+          <!-- Se llena desde script.js (✏️ edita el objeto SPOTIFY o el archivo spotify.json) -->
+          <a class="music__profile" id="spotifyProfile" href="#" target="_blank" rel="noopener">
+            <span class="music__avatar"></span>
+            <span class="music__who"><small class="mono">Spotify</small><b>Daniel Valderrama</b></span>
+            <span class="music__arrow">↗</span>
+          </a>
+        </div>
+        <div class="music__grid" id="spotifyGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACTO ===== -->
+    <section id="contacto" class="contact">
+      <p class="mono contact__kicker">¿Tienes una idea?</p>
+      <h2 class="contact__title"><a href="https://www.linkedin.com/in/daniel-fernando-valderrama-samboni-104792346/" target="_blank" rel="noopener" class="contact__link">Hablemos<em>↗</em></a></h2>
+      <div class="contact__row">
+        <!-- ✏️ Tu correo y redes -->
+        <a href="https://www.instagram.com/dv30.4/" target="_blank" rel="noopener" class="contact__item"><span class="mono">Instagram</span>@dv30.4</a>
+        <a href="https://www.linkedin.com/in/daniel-fernando-valderrama-samboni-104792346/" target="_blank" rel="noopener" class="contact__item"><span class="mono">LinkedIn</span>Daniel Valderrama</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer mono">
+    <span>© <span id="year"></span> Daniel Valderrama</span>
+    <span id="clock">--:--</span>
+    <a href="#inicio">Volver arriba ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+  <script type="module" src="hero3d.js"></script>
+</body>
+</html>
